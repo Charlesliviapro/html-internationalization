@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unicode Handling Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .example {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            background-color: #f9f9f9;
+        }
+        .unicode-display {
+            font-size: 24px;
+            padding: 15px;
+            border: 2px solid #FF9800;
+            background-color: #FFF3E0;
+            margin: 10px 0;
+        }
+        code {
+            background-color: #e8e8e8;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #FF9800;
+            padding-bottom: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #FF9800;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <h1>Unicode Handling in HTML</h1>
+    
+    <p>Unicode enables representation of characters from all writing systems. The <code>&lt;meta charset="UTF-8"&gt;</code> tag is essential for proper Unicode support.</p>
+
+    <h2>1. Character Encoding Declaration</h2>
+    <div class="example">
+        <p><strong>Always include in the <code>&lt;head&gt;</code>:</strong></p>
+        <code>&lt;meta charset="UTF-8"&gt;</code>
+        <p>This must be within the first 1024 bytes of the HTML document.</p>
+    </div>
+
+    <h2>2. Multilingual Characters</h2>
+    <div class="example">
+        <table>
+            <tr>
+                <th>Language</th>
+                <th>Text</th>
+                <th>Characters</th>
+            </tr>
+            <tr>
+                <td>English</td>
+                <td>Hello World</td>
+                <td>Basic Latin</td>
+            </tr>
+            <tr>
+                <td>Spanish</td>
+                <td>¡Hola! ñoño</td>
+                <td>Accented characters</td>
+            </tr>
+            <tr>
+                <td>French</td>
+                <td>Bonjour à tous, ça va?</td>
+                <td>À, é, è, ç</td>
+            </tr>
+            <tr>
+                <td>German</td>
+                <td>Guten Tag, Straße, Äpfel</td>
+                <td>ß, Ä, Ö, Ü</td>
+            </tr>
+            <tr>
+                <td>Greek</td>
+                <td>Γειά σου κόσμε (Geia sou kosme)</td>
+                <td>Greek alphabet</td>
+            </tr>
+            <tr>
+                <td>Russian</td>
+                <td>Привет мир (Privet mir)</td>
+                <td>Cyrillic alphabet</td>
+            </tr>
+            <tr>
+                <td>Arabic</td>
+                <td>مرحبا بالعالم</td>
+                <td>Arabic script</td>
+            </tr>
+            <tr>
+                <td>Hebrew</td>
+                <td>שלום עולם</td>
+                <td>Hebrew script</td>
+            </tr>
+            <tr>
+                <td>Chinese</td>
+                <td>你好世界 (Nǐ hǎo shìjiè)</td>
+                <td>Hanzi characters</td>
+            </tr>
+            <tr>
+                <td>Japanese</td>
+                <td>こんにちは世界 (Konnichiwa sekai)</td>
+                <td>Hiragana + Kanji</td>
+            </tr>
+            <tr>
+                <td>Korean</td>
+                <td>안녕하세요 세계 (Annyeonghaseyo segye)</td>
+                <td>Hangul</td>
+            </tr>
+            <tr>
+                <td>Hindi</td>
+                <td>नमस्ते दुनिया (Namaste duniya)</td>
+                <td>Devanagari script</td>
+            </tr>
+            <tr>
+                <td>Thai</td>
+                <td>สวัสดีชาวโลก (Sawatdee chao lok)</td>
+                <td>Thai script</td>
+            </tr>
+        </table>
+    </div>
+
+    <h2>3. Special Unicode Characters</h2>
+    <div class="example">
+        <div class="unicode-display">
+            <p><strong>Emojis:</strong> 😀 😍 🎉 🌍 🚀 ⭐ 💡 📱 🎨 🎵</p>
+            <p><strong>Symbols:</strong> © ® ™ € £ ¥ § ¶ † ‡ • ° ± × ÷</p>
+            <p><strong>Arrows:</strong> ← → ↑ ↓ ↔ ↕ ⇐ ⇒ ⇑ ⇓</p>
+            <p><strong>Math:</strong> ∞ ≠ ≤ ≥ ± × ÷ √ ∑ ∫ π ∂</p>
+            <p><strong>Punctuation:</strong> " " ' ' „ « » ‹ › — – …</p>
+        </div>
+    </div>
+
+    <h2>4. HTML Entities vs Unicode</h2>
+    <div class="example">
+        <table>
+            <tr>
+                <th>Character</th>
+                <th>Direct Unicode</th>
+                <th>HTML Entity</th>
+                <th>Numeric Entity</th>
+            </tr>
+            <tr>
+                <td>&lt;</td>
+                <td>(use entity)</td>
+                <td>&amp;lt;</td>
+                <td>&amp;#60;</td>
+            </tr>
+            <tr>
+                <td>&gt;</td>
+                <td>(use entity)</td>
+                <td>&amp;gt;</td>
+                <td>&amp;#62;</td>
+            </tr>
+            <tr>
+                <td>&amp;</td>
+                <td>(use entity)</td>
+                <td>&amp;amp;</td>
+                <td>&amp;#38;</td>
+            </tr>
+            <tr>
+                <td>&quot;</td>
+                <td>"</td>
+                <td>&amp;quot;</td>
+                <td>&amp;#34;</td>
+            </tr>
+            <tr>
+                <td>©</td>
+                <td>©</td>
+                <td>&amp;copy;</td>
+                <td>&amp;#169;</td>
+            </tr>
+            <tr>
+                <td>€</td>
+                <td>€</td>
+                <td>&amp;euro;</td>
+                <td>&amp;#8364;</td>
+            </tr>
+        </table>
+        <p><strong>Note:</strong> With UTF-8, you can use direct Unicode characters for most symbols. HTML entities are mainly needed for characters with special meaning in HTML (&lt; &gt; &amp;).</p>
+    </div>
+
+    <h2>5. Combining Characters</h2>
+    <div class="example">
+        <p>Some characters are composed of multiple Unicode code points:</p>
+        <div class="unicode-display">
+            <p>é can be: e + ´ (combining acute accent) = é</p>
+            <p>ñ can be: n + ~ (combining tilde) = ñ</p>
+            <p>Emoji with skin tone: 👋 + 🏽 = 👋🏽</p>
+        </div>
+        <p>This is important for text processing, searching, and sorting.</p>
+    </div>
+
+    <h2>6. Zero-Width Characters</h2>
+    <div class="example">
+        <p><strong>Zero-Width Joiner (ZWJ):</strong> Used to combine emojis</p>
+        <div class="unicode-display">
+            👨 + ZWJ + 👩 + ZWJ + 👧 = 👨‍👩‍👧 (Family emoji)
+        </div>
+        <p><strong>Zero-Width Non-Joiner (ZWNJ):</strong> Prevents ligatures in some scripts</p>
+        <p><strong>Zero-Width Space:</strong> Enables line breaking without visible space</p>
+    </div>
+
+    <h2>7. Best Practices</h2>
+    <div class="example">
+        <ul>
+            <li>Always use <code>&lt;meta charset="UTF-8"&gt;</code> in the document head</li>
+            <li>Save your HTML files with UTF-8 encoding (no BOM)</li>
+            <li>Use direct Unicode characters instead of HTML entities (except for &lt; &gt; &amp;)</li>
+            <li>Be aware of normalization forms (NFC vs NFD) for text comparison</li>
+            <li>Test with various scripts and emoji to ensure proper rendering</li>
+            <li>Consider using web fonts if certain Unicode ranges aren't well-supported</li>
+        </ul>
+    </div>
+
+    <h2>8. Testing Different Scripts</h2>
+    <div class="example">
+        <div class="unicode-display">
+            <p lang="el">Ελληνικά (Greek)</p>
+            <p lang="ru">Русский (Russian)</p>
+            <p lang="ar" dir="rtl">العربية (Arabic)</p>
+            <p lang="he" dir="rtl">עברית (Hebrew)</p>
+            <p lang="zh">中文 (Chinese)</p>
+            <p lang="ja">日本語 (Japanese)</p>
+            <p lang="ko">한국어 (Korean)</p>
+            <p lang="hi">हिन्दी (Hindi)</p>
+            <p lang="th">ไทย (Thai)</p>
+            <p lang="vi">Tiếng Việt (Vietnamese)</p>
+        </div>
+    </div>
+
+</body>
+</html>
