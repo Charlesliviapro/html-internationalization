@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unicode Handling Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .example {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            background-color: #f9f9f9;
+        }
+        .unicode-display {
+            font-size: 1.5em;
+            padding: 15px;
+            background-color: #fff;
+            border-left: 4px solid #007bff;
+            margin: 10px 0;
+        }
+        code {
+            background-color: #e8e8e8;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .emoji-section {
+            font-size: 2em;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Unicode Handling in HTML</h1>
+    <p>This page demonstrates proper Unicode handling in HTML documents, including various character sets, special characters, and encoding considerations.</p>
+
+    <div class="example">
+        <h2>Character Encoding Declaration</h2>
+        <p>Always declare UTF-8 encoding in your HTML documents:</p>
+        <code>&lt;meta charset="UTF-8"&gt;</code>
+        <p>UTF-8 is the recommended character encoding for the web as it can represent any character in the Unicode standard.</p>
+    </div>
+
+    <div class="example">
+        <h2>Basic Multilingual Plane (BMP) Characters</h2>
+        <p>UTF-8 can encode all characters from various scripts:</p>
+        
+        <table>
+            <tr>
+                <th>Script</th>
+                <th>Characters</th>
+                <th>Example Text</th>
+            </tr>
+            <tr>
+                <td>Latin</td>
+                <td>A-Z, a-z</td>
+                <td>Hello World</td>
+            </tr>
+            <tr>
+                <td>Latin Extended</td>
+                <td>À, É, Ñ, Ü</td>
+                <td>Café, Niño, Zürich</td>
+            </tr>
+            <tr>
+                <td>Greek</td>
+                <td>Α, Β, Γ, Δ</td>
+                <td>Αλφάβητο (Alphabet)</td>
+            </tr>
+            <tr>
+                <td>Cyrillic</td>
+                <td>А, Б, В, Г</td>
+                <td>Привет мир</td>
+            </tr>
+            <tr>
+                <td>Arabic</td>
+                <td>ا, ب, ت, ث</td>
+                <td>مرحبا</td>
+            </tr>
+            <tr>
+                <td>Hebrew</td>
+                <td>א, ב, ג, ד</td>
+                <td>שלום</td>
+            </tr>
+            <tr>
+                <td>Chinese</td>
+                <td>汉字</td>
+                <td>你好世界</td>
+            </tr>
+            <tr>
+                <td>Japanese</td>
+                <td>ひらがな, カタカナ, 漢字</td>
+                <td>こんにちは世界</td>
+            </tr>
+            <tr>
+                <td>Korean</td>
+                <td>한글</td>
+                <td>안녕하세요</td>
+            </tr>
+            <tr>
+                <td>Thai</td>
+                <td>ก, ข, ค</td>
+                <td>สวัสดี</td>
+            </tr>
+            <tr>
+                <td>Devanagari</td>
+                <td>अ, आ, इ</td>
+                <td>नमस्ते (Hindi)</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="example">
+        <h2>Special Characters and Symbols</h2>
+        
+        <h3>Mathematical Symbols</h3>
+        <div class="unicode-display">
+            ∑ ∫ ∂ ∞ ≈ ≠ ≤ ≥ ± × ÷ √ ∏ ∆
+        </div>
+        <p><small>Summation, integral, partial derivative, infinity, approximately equal, not equal, less/greater than or equal, plus-minus, multiply, divide, square root, product, delta</small></p>
+
+        <h3>Currency Symbols</h3>
+        <div class="unicode-display">
+            $ € £ ¥ ₹ ₽ ₩ ₪ ₱ ฿ ₴ ₫
+        </div>
+        <p><small>Dollar, Euro, Pound, Yen, Rupee, Ruble, Won, Shekel, Peso, Baht, Hryvnia, Dong</small></p>
+
+        <h3>Arrows and Geometric Shapes</h3>
+        <div class="unicode-display">
+            ← → ↑ ↓ ↔ ↕ ⇐ ⇒ ⇔ ■ □ ● ○ ▲ △ ★ ☆
+        </div>
+
+        <h3>Punctuation and Special Marks</h3>
+        <div class="unicode-display">
+            « » " " ' ' – — … • · ‹ › ¡ ¿
+        </div>
+        <p><small>Guillemets, smart quotes, en-dash, em-dash, ellipsis, bullets, single guillemets, inverted punctuation</small></p>
+    </div>
+
+    <div class="example">
+        <h2>Emoji Support 😀</h2>
+        <p>Modern browsers support emoji, which are part of the Unicode standard:</p>
+        
+        <div class="emoji-section">
+            😀 😃 😄 😁 😊 😍 🥰 😘 😎 🤩
+        </div>
+        <div class="emoji-section">
+            👍 👎 👏 🙌 🤝 ✋ 👋 🤚 💪 🦾
+        </div>
+        <div class="emoji-section">
+            ❤️ 💙 💚 💛 🧡 💜 🖤 🤍 🤎 💔
+        </div>
+        <div class="emoji-section">
+            🌍 🌎 🌏 🌞 🌜 ⭐ 🌟 ✨ ⚡ 🔥
+        </div>
+        <div class="emoji-section">
+            🚀 ✈️ 🚗 🚲 🚂 🚢 ⛵ 🏠 🏢 🏰
+        </div>
+        
+        <p><strong>Note:</strong> Emoji appearance may vary between platforms (iOS, Android, Windows, etc.)</p>
+    </div>
+
+    <div class="example">
+        <h2>Combining Characters and Diacritics</h2>
+        <p>Unicode supports combining characters that modify base characters:</p>
+        
+        <table>
+            <tr>
+                <th>Base + Combining</th>
+                <th>Result</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>e + ́ (U+0301)</td>
+                <td>é</td>
+                <td>Acute accent</td>
+            </tr>
+            <tr>
+                <td>e + ̀ (U+0300)</td>
+                <td>è</td>
+                <td>Grave accent</td>
+            </tr>
+            <tr>
+                <td>n + ̃ (U+0303)</td>
+                <td>ñ</td>
+                <td>Tilde</td>
+            </tr>
+            <tr>
+                <td>a + ̊ (U+030A)</td>
+                <td>å</td>
+                <td>Ring above</td>
+            </tr>
+            <tr>
+                <td>o + ̈ (U+0308)</td>
+                <td>ö</td>
+                <td>Diaeresis</td>
+            </tr>
+        </table>
+        
+        <p><strong>Normalization:</strong> Characters can be represented in different ways (precomposed vs. decomposed). Web applications should normalize Unicode strings for consistent comparison.</p>
+    </div>
+
+    <div class="example">
+        <h2>Zero-Width Characters</h2>
+        <p>Unicode includes invisible characters that affect text rendering:</p>
+        <ul>
+            <li><strong>ZERO WIDTH SPACE (U+200B):</strong> Allows line breaks without visible space</li>
+            <li><strong>ZERO WIDTH NON-JOINER (U+200C):</strong> Prevents character joining</li>
+            <li><strong>ZERO WIDTH JOINER (U+200D):</strong> Forces character joining</li>
+            <li><strong>WORD JOINER (U+2060):</strong> Prevents line breaks</li>
+        </ul>
+        
+        <h3>Example: Breaking Long Words</h3>
+        <div style="width: 200px; border: 1px solid #ccc; padding: 10px;">
+            <p>Without zero-width space: supercalifragilisticexpialidocious</p>
+            <p>With zero-width space: super​califragilistic​expialidocious</p>
+        </div>
+    </div>
+
+    <div class="example">
+        <h2>HTML Entity References</h2>
+        <p>You can reference Unicode characters using HTML entities:</p>
+        
+        <table>
+            <tr>
+                <th>Character</th>
+                <th>Numeric</th>
+                <th>Named Entity</th>
+                <th>Direct UTF-8</th>
+            </tr>
+            <tr>
+                <td>&lt;</td>
+                <td><code>&amp;#60;</code></td>
+                <td><code>&amp;lt;</code></td>
+                <td>Direct typing not recommended</td>
+            </tr>
+            <tr>
+                <td>&gt;</td>
+                <td><code>&amp;#62;</code></td>
+                <td><code>&amp;gt;</code></td>
+                <td>Direct typing not recommended</td>
+            </tr>
+            <tr>
+                <td>&amp;</td>
+                <td><code>&amp;#38;</code></td>
+                <td><code>&amp;amp;</code></td>
+                <td>Direct typing not recommended</td>
+            </tr>
+            <tr>
+                <td>©</td>
+                <td><code>&amp;#169;</code></td>
+                <td><code>&amp;copy;</code></td>
+                <td>©</td>
+            </tr>
+            <tr>
+                <td>€</td>
+                <td><code>&amp;#8364;</code></td>
+                <td><code>&amp;euro;</code></td>
+                <td>€</td>
+            </tr>
+            <tr>
+                <td>™</td>
+                <td><code>&amp;#8482;</code></td>
+                <td><code>&amp;trade;</code></td>
+                <td>™</td>
+            </tr>
+        </table>
+        
+        <p><strong>Best Practice:</strong> With UTF-8 encoding, you can directly type most characters. HTML entities are mainly needed for special characters like <code>&lt;</code>, <code>&gt;</code>, and <code>&amp;</code>.</p>
+    </div>
+
+    <div class="example">
+        <h2>Right-to-Left Override (Security Consideration)</h2>
+        <p>Be aware of Unicode characters that can be exploited for security attacks:</p>
+        <div style="background-color: #fff3cd; padding: 10px; border-left: 4px solid #ffc107;">
+            <strong>⚠️ Warning:</strong> The Right-to-Left Override (U+202E) can disguise file extensions and create security vulnerabilities. Always validate and sanitize user input.
+        </div>
+    </div>
+
+    <div class="example">
+        <h2>Best Practices for Unicode Handling</h2>
+        <ul>
+            <li>Always use <code>&lt;meta charset="UTF-8"&gt;</code> in your HTML head</li>
+            <li>Save HTML files in UTF-8 encoding without BOM (Byte Order Mark)</li>
+            <li>Configure your web server to send <code>Content-Type: text/html; charset=UTF-8</code> header</li>
+            <li>Use Unicode normalization (NFC) for consistent text comparison</li>
+            <li>Test your application with various Unicode characters, including emoji and special symbols</li>
+            <li>Be aware of font support limitations for different Unicode ranges</li>
+            <li>Consider using web fonts that support international characters</li>
+            <li>Sanitize user input to prevent Unicode-based security vulnerabilities</li>
+            <li>Use proper language and direction attributes alongside Unicode characters</li>
+        </ul>
+    </div>
+
+    <footer>
+        <p><em>Unicode version 15.0 defines over 149,000 characters covering 161 modern and historic scripts.</em></p>
+    </footer>
+</body>
+</html>

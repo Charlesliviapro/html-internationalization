@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Attributes Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .example {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            background-color: #f9f9f9;
+        }
+        code {
+            background-color: #e8e8e8;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML Language Attributes Examples</h1>
+    <p>This page demonstrates the correct usage of the <code>lang</code> attribute in HTML to specify the language of content.</p>
+
+    <div class="example">
+        <h2>Document-Level Language</h2>
+        <p>The primary language of this document is set in the <code>&lt;html&gt;</code> tag:</p>
+        <code>&lt;html lang="en"&gt;</code>
+        <p>This tells browsers and assistive technologies that the main content is in English.</p>
+    </div>
+
+    <div class="example">
+        <h2>Inline Language Changes</h2>
+        <p>When including content in different languages, use the <code>lang</code> attribute on the appropriate element:</p>
+        
+        <h3>Example 1: French</h3>
+        <p>The French phrase <span lang="fr">"Bonjour le monde"</span> means "Hello world" in English.</p>
+        
+        <h3>Example 2: Spanish</h3>
+        <p>In Spanish, we say <span lang="es">"Hola mundo"</span>.</p>
+        
+        <h3>Example 3: German</h3>
+        <p>The German greeting is <span lang="de">"Guten Tag"</span>.</p>
+        
+        <h3>Example 4: Japanese</h3>
+        <p>In Japanese: <span lang="ja">こんにちは世界</span> (Konnichiwa sekai)</p>
+        
+        <h3>Example 5: Chinese (Simplified)</h3>
+        <p>Chinese: <span lang="zh-CN">你好世界</span> (Nǐ hǎo shìjiè)</p>
+    </div>
+
+    <div class="example">
+        <h2>Language Subtags</h2>
+        <p>Language tags can include region subtags for more specific identification:</p>
+        <ul>
+            <li><code>en-US</code>: English (United States)</li>
+            <li><code>en-GB</code>: English (United Kingdom)</li>
+            <li><code>zh-CN</code>: Chinese (Simplified, China)</li>
+            <li><code>zh-TW</code>: Chinese (Traditional, Taiwan)</li>
+            <li><code>pt-BR</code>: Portuguese (Brazil)</li>
+            <li><code>pt-PT</code>: Portuguese (Portugal)</li>
+        </ul>
+        
+        <h3>Example:</h3>
+        <p lang="en-US">This text uses American English conventions.</p>
+        <p lang="en-GB">This text uses British English conventions.</p>
+    </div>
+
+    <div class="example">
+        <h2>Block-Level Language Changes</h2>
+        <p>For larger blocks of content in a different language, apply the <code>lang</code> attribute to block-level elements:</p>
+        
+        <blockquote lang="it">
+            <p>"La vita è bella" è un famoso film italiano che significa "La vita è bella" in inglese.</p>
+        </blockquote>
+        
+        <div lang="ru">
+            <h3>Русский текст</h3>
+            <p>Это пример текста на русском языке. Правильное использование атрибута lang помогает браузерам и вспомогательным технологиям правильно обрабатывать контент.</p>
+        </div>
+    </div>
+
+    <div class="example">
+        <h2>Why Language Attributes Matter</h2>
+        <ul>
+            <li><strong>Accessibility:</strong> Screen readers use the <code>lang</code> attribute to select the appropriate voice and pronunciation rules.</li>
+            <li><strong>Search Engines:</strong> Search engines use language information for better indexing and serving relevant results.</li>
+            <li><strong>Translation Tools:</strong> Browser translation features rely on correct language identification.</li>
+            <li><strong>Typography:</strong> Different languages may require different fonts, line spacing, and text rendering.</li>
+            <li><strong>Hyphenation:</strong> Browsers can apply language-specific hyphenation rules.</li>
+        </ul>
+    </div>
+
+    <footer>
+        <p><em>Language attributes follow the BCP 47 standard (IETF language tags).</em></p>
+    </footer>
+</body>
+</html>
