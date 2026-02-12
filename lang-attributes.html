@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lang Attributes Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .example {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            background-color: #f9f9f9;
+        }
+        code {
+            background-color: #e8e8e8;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #4CAF50;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML Language Attributes (lang)</h1>
+    
+    <p>The <code>lang</code> attribute specifies the language of an element's content. This is crucial for accessibility, search engines, and proper text rendering.</p>
+
+    <h2>1. Document-Level Language</h2>
+    <div class="example">
+        <p>The primary language is set on the <code>&lt;html&gt;</code> tag:</p>
+        <code>&lt;html lang="en"&gt;</code>
+        <p>This example page has <code>lang="en"</code> for English.</p>
+    </div>
+
+    <h2>2. Mixed Language Content</h2>
+    <div class="example">
+        <p>English text with a <span lang="fr">phrase en français</span> (phrase in French).</p>
+        <p>Technical note: <span lang="es">Hola mundo</span> means "Hello world" in Spanish.</p>
+        <p>Japanese greeting: <span lang="ja">こんにちは</span> (Konnichiwa)</p>
+    </div>
+
+    <h2>3. Common Language Codes</h2>
+    <div class="example">
+        <ul>
+            <li><code>en</code> - English</li>
+            <li><code>en-US</code> - English (United States)</li>
+            <li><code>en-GB</code> - English (United Kingdom)</li>
+            <li><code>es</code> - Spanish</li>
+            <li><code>fr</code> - French</li>
+            <li><code>de</code> - German</li>
+            <li><code>zh</code> - Chinese</li>
+            <li><code>ja</code> - Japanese</li>
+            <li><code>ar</code> - Arabic</li>
+        </ul>
+    </div>
+
+    <h2>4. Block-Level Language Changes</h2>
+    <div class="example">
+        <blockquote lang="de">
+            <p>Guten Tag! Dies ist ein deutscher Text. Die deutsche Sprache ist sehr präzise und ausdrucksstark.</p>
+            <footer>— A German quotation</footer>
+        </blockquote>
+    </div>
+
+    <h2>5. Accessibility Benefits</h2>
+    <div class="example">
+        <p>Screen readers use the <code>lang</code> attribute to:</p>
+        <ul>
+            <li>Select the correct pronunciation</li>
+            <li>Choose appropriate voice</li>
+            <li>Apply language-specific rules</li>
+        </ul>
+        <p>Example: <span lang="it">Ciao bella!</span> (Hello beautiful! in Italian)</p>
+    </div>
+
+</body>
+</html>

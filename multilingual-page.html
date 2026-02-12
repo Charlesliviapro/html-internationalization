@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multilingual Page Structure</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .language-switcher {
+            display: flex;
+            gap: 10px;
+        }
+        .lang-btn {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border: 1px solid white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .lang-btn:hover, .lang-btn.active {
+            background: white;
+            color: #667eea;
+        }
+        h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        .tagline {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        main {
+            padding: 40px 0;
+        }
+        .content-section {
+            display: none;
+            margin-bottom: 40px;
+        }
+        .content-section.active {
+            display: block;
+        }
+        .welcome-box {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 5px solid #667eea;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .feature-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        .feature-card h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+        .rtl {
+            direction: rtl;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">🌍 GlobalSite</div>
+                <div class="language-switcher">
+                    <button class="lang-btn active" onclick="switchLanguage('en')">English</button>
+                    <button class="lang-btn" onclick="switchLanguage('es')">Español</button>
+                    <button class="lang-btn" onclick="switchLanguage('fr')">Français</button>
+                    <button class="lang-btn" onclick="switchLanguage('ar')">العربية</button>
+                    <button class="lang-btn" onclick="switchLanguage('zh')">中文</button>
+                </div>
+            </nav>
+            <div id="header-content">
+                <!-- Header content will be dynamically updated -->
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- English Content -->
+        <section id="content-en" class="content-section active" lang="en">
+            <div class="welcome-box">
+                <h2>Welcome to Our Multilingual Website</h2>
+                <p>This page demonstrates a simple multilingual structure using HTML, CSS, and JavaScript. Choose your preferred language from the navigation above.</p>
+            </div>
+
+            <h2>Key Features</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>🌐 Language Support</h3>
+                    <p>Support for multiple languages with proper lang attributes and direction handling.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>♿ Accessibility</h3>
+                    <p>Proper language tags help screen readers pronounce content correctly.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🔍 SEO Friendly</h3>
+                    <p>Search engines can better understand and index multilingual content.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📱 Responsive</h3>
+                    <p>Works seamlessly across all devices and screen sizes.</p>
+                </div>
+            </div>
+
+            <h2>About Internationalization</h2>
+            <p>Internationalization (i18n) is the process of designing and developing software applications that can be adapted to various languages and regions without engineering changes. This involves:</p>
+            <ul style="margin: 20px 40px;">
+                <li>Using proper character encoding (UTF-8)</li>
+                <li>Implementing language and direction attributes</li>
+                <li>Separating content from code</li>
+                <li>Supporting different date, time, and number formats</li>
+                <li>Handling text expansion and contraction</li>
+            </ul>
+        </section>
+
+        <!-- Spanish Content -->
+        <section id="content-es" class="content-section" lang="es">
+            <div class="welcome-box">
+                <h2>Bienvenido a Nuestro Sitio Web Multilingüe</h2>
+                <p>Esta página demuestra una estructura multilingüe simple usando HTML, CSS y JavaScript. Elija su idioma preferido en la navegación superior.</p>
+            </div>
+
+            <h2>Características Principales</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>🌐 Soporte de Idiomas</h3>
+                    <p>Soporte para múltiples idiomas con atributos lang apropiados y manejo de dirección.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>♿ Accesibilidad</h3>
+                    <p>Las etiquetas de idioma apropiadas ayudan a los lectores de pantalla a pronunciar el contenido correctamente.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🔍 Amigable con SEO</h3>
+                    <p>Los motores de búsqueda pueden entender e indexar mejor el contenido multilingüe.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📱 Responsivo</h3>
+                    <p>Funciona sin problemas en todos los dispositivos y tamaños de pantalla.</p>
+                </div>
+            </div>
+
+            <h2>Acerca de la Internacionalización</h2>
+            <p>La internacionalización (i18n) es el proceso de diseñar y desarrollar aplicaciones de software que pueden adaptarse a varios idiomas y regiones sin cambios de ingeniería. Esto implica:</p>
+            <ul style="margin: 20px 40px;">
+                <li>Usar codificación de caracteres apropiada (UTF-8)</li>
+                <li>Implementar atributos de idioma y dirección</li>
+                <li>Separar el contenido del código</li>
+                <li>Soportar diferentes formatos de fecha, hora y número</li>
+                <li>Manejar la expansión y contracción del texto</li>
+            </ul>
+        </section>
+
+        <!-- French Content -->
+        <section id="content-fr" class="content-section" lang="fr">
+            <div class="welcome-box">
+                <h2>Bienvenue sur Notre Site Web Multilingue</h2>
+                <p>Cette page démontre une structure multilingue simple utilisant HTML, CSS et JavaScript. Choisissez votre langue préférée dans la navigation ci-dessus.</p>
+            </div>
+
+            <h2>Fonctionnalités Clés</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>🌐 Support Linguistique</h3>
+                    <p>Support pour plusieurs langues avec des attributs lang appropriés et gestion de la direction.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>♿ Accessibilité</h3>
+                    <p>Les balises de langue appropriées aident les lecteurs d'écran à prononcer correctement le contenu.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🔍 Optimisé pour le SEO</h3>
+                    <p>Les moteurs de recherche peuvent mieux comprendre et indexer le contenu multilingue.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📱 Responsive</h3>
+                    <p>Fonctionne parfaitement sur tous les appareils et tailles d'écran.</p>
+                </div>
+            </div>
+
+            <h2>À Propos de l'Internationalisation</h2>
+            <p>L'internationalisation (i18n) est le processus de conception et de développement d'applications logicielles qui peuvent être adaptées à diverses langues et régions sans modifications techniques. Cela implique :</p>
+            <ul style="margin: 20px 40px;">
+                <li>Utiliser un encodage de caractères approprié (UTF-8)</li>
+                <li>Implémenter des attributs de langue et de direction</li>
+                <li>Séparer le contenu du code</li>
+                <li>Prendre en charge différents formats de date, heure et nombre</li>
+                <li>Gérer l'expansion et la contraction du texte</li>
+            </ul>
+        </section>
+
+        <!-- Arabic Content (RTL) -->
+        <section id="content-ar" class="content-section rtl" lang="ar" dir="rtl">
+            <div class="welcome-box">
+                <h2>مرحبا بك في موقعنا متعدد اللغات</h2>
+                <p>توضح هذه الصفحة بنية متعددة اللغات بسيطة باستخدام HTML و CSS و JavaScript. اختر لغتك المفضلة من القائمة أعلاه.</p>
+            </div>
+
+            <h2>الميزات الرئيسية</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>🌐 دعم اللغات</h3>
+                    <p>دعم لغات متعددة مع سمات اللغة المناسبة ومعالجة الاتجاه.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>♿ إمكانية الوصول</h3>
+                    <p>تساعد علامات اللغة المناسبة قارئات الشاشة على نطق المحتوى بشكل صحيح.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🔍 صديق لمحركات البحث</h3>
+                    <p>يمكن لمحركات البحث فهم وفهرسة المحتوى متعدد اللغات بشكل أفضل.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📱 متجاوب</h3>
+                    <p>يعمل بسلاسة عبر جميع الأجهزة وأحجام الشاشات.</p>
+                </div>
+            </div>
+
+            <h2>حول التدويل</h2>
+            <p>التدويل (i18n) هو عملية تصميم وتطوير تطبيقات البرمجيات التي يمكن تكييفها مع مختلف اللغات والمناطق دون تغييرات هندسية. يتضمن هذا:</p>
+            <ul style="margin: 20px 40px;">
+                <li>استخدام ترميز الأحرف المناسب (UTF-8)</li>
+                <li>تنفيذ سمات اللغة والاتجاه</li>
+                <li>فصل المحتوى عن الكود</li>
+                <li>دعم تنسيقات التاريخ والوقت والأرقام المختلفة</li>
+                <li>التعامل مع توسع وانكماش النص</li>
+            </ul>
+        </section>
+
+        <!-- Chinese Content -->
+        <section id="content-zh" class="content-section" lang="zh">
+            <div class="welcome-box">
+                <h2>欢迎访问我们的多语言网站</h2>
+                <p>此页面演示了使用 HTML、CSS 和 JavaScript 的简单多语言结构。从上方导航栏选择您的首选语言。</p>
+            </div>
+
+            <h2>主要特点</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>🌐 语言支持</h3>
+                    <p>支持多种语言，具有适当的语言属性和方向处理。</p>
+                </div>
+                <div class="feature-card">
+                    <h3>♿ 可访问性</h3>
+                    <p>适当的语言标签帮助屏幕阅读器正确发音内容。</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🔍 搜索引擎友好</h3>
+                    <p>搜索引擎可以更好地理解和索引多语言内容。</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📱 响应式</h3>
+                    <p>在所有设备和屏幕尺寸上无缝工作。</p>
+                </div>
+            </div>
+
+            <h2>关于国际化</h2>
+            <p>国际化（i18n）是设计和开发软件应用程序的过程，使其能够适应各种语言和地区，而无需进行工程更改。这包括：</p>
+            <ul style="margin: 20px 40px;">
+                <li>使用适当的字符编码（UTF-8）</li>
+                <li>实现语言和方向属性</li>
+                <li>将内容与代码分离</li>
+                <li>支持不同的日期、时间和数字格式</li>
+                <li>处理文本的扩展和收缩</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p id="footer-text">© 2024 GlobalSite. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const translations = {
+            en: {
+                title: "Multilingual Website",
+                tagline: "Experience the web in your language",
+                footer: "© 2024 GlobalSite. All rights reserved."
+            },
+            es: {
+                title: "Sitio Web Multilingüe",
+                tagline: "Experimenta la web en tu idioma",
+                footer: "© 2024 GlobalSite. Todos los derechos reservados."
+            },
+            fr: {
+                title: "Site Web Multilingue",
+                tagline: "Découvrez le web dans votre langue",
+                footer: "© 2024 GlobalSite. Tous droits réservés."
+            },
+            ar: {
+                title: "موقع متعدد اللغات",
+                tagline: "استكشف الويب بلغتك",
+                footer: "© 2024 GlobalSite. جميع الحقوق محفوظة."
+            },
+            zh: {
+                title: "多语言网站",
+                tagline: "用您的语言体验网络",
+                footer: "© 2024 GlobalSite. 保留所有权利。"
+            }
+        };
+
+        function switchLanguage(lang) {
+            // Update active button
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+
+            // Hide all content sections
+            document.querySelectorAll('.content-section').forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // Show selected language content
+            document.getElementById('content-' + lang).classList.add('active');
+
+            // Update header
+            const isRTL = lang === 'ar';
+            document.getElementById('header-content').innerHTML = `
+                <h1>${translations[lang].title}</h1>
+                <p class="tagline">${translations[lang].tagline}</p>
+            `;
+            document.getElementById('header-content').style.direction = isRTL ? 'rtl' : 'ltr';
+
+            // Update footer
+            document.getElementById('footer-text').textContent = translations[lang].footer;
+            document.getElementById('footer-text').style.direction = isRTL ? 'rtl' : 'ltr';
+
+            // Update document lang attribute
+            document.documentElement.lang = lang;
+
+            // Update document dir attribute
+            document.documentElement.dir = isRTL ? 'rtl' : 'ltr';
+
+            // Update page title
+            document.title = translations[lang].title;
+        }
+
+        // Initialize with English
+        switchLanguage('en');
+    </script>
+</body>
+</html>
