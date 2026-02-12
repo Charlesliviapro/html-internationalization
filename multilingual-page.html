@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multilingual Page Example - Welcome</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        /* Header Navigation */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        .lang-switcher {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .lang-switcher a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        .lang-switcher a:hover {
+            background-color: #34495e;
+        }
+        
+        .lang-switcher a.active {
+            background-color: #3498db;
+        }
+        
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .content-card {
+            background-color: #f8f9fa;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .content-card h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .content-card p {
+            color: #555;
+            margin-bottom: 10px;
+        }
+        
+        .flag {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+        
+        /* RTL Support */
+        [dir="rtl"] .content-grid,
+        [dir="rtl"] nav {
+            direction: rtl;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🌍 GlobalSite</div>
+            <div class="lang-switcher">
+                <a href="#" class="active" hreflang="en">English</a>
+                <a href="#" hreflang="es">Español</a>
+                <a href="#" hreflang="fr">Français</a>
+                <a href="#" hreflang="ar">العربية</a>
+                <a href="#" hreflang="zh">中文</a>
+                <a href="#" hreflang="ja">日本語</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero">
+            <h1>Welcome to Our Global Community</h1>
+            <p>Connecting people across languages and cultures</p>
+        </div>
+
+        <div class="content-grid">
+            <!-- English Section -->
+            <article class="content-card" lang="en">
+                <span class="flag">🇬🇧</span>
+                <h2>English</h2>
+                <p><strong>Hello World!</strong></p>
+                <p>Welcome to our multilingual website. We believe in making content accessible to everyone, regardless of their native language.</p>
+                <p>This page demonstrates how to structure a multilingual website using proper HTML internationalization techniques.</p>
+            </article>
+
+            <!-- Spanish Section -->
+            <article class="content-card" lang="es">
+                <span class="flag">🇪🇸</span>
+                <h2>Español</h2>
+                <p><strong>¡Hola Mundo!</strong></p>
+                <p>Bienvenido a nuestro sitio web multilingüe. Creemos en hacer que el contenido sea accesible para todos, independientemente de su idioma nativo.</p>
+                <p>Esta página demuestra cómo estructurar un sitio web multilingüe utilizando técnicas adecuadas de internacionalización HTML.</p>
+            </article>
+
+            <!-- French Section -->
+            <article class="content-card" lang="fr">
+                <span class="flag">🇫🇷</span>
+                <h2>Français</h2>
+                <p><strong>Bonjour le monde!</strong></p>
+                <p>Bienvenue sur notre site web multilingue. Nous croyons qu'il faut rendre le contenu accessible à tous, quelle que soit leur langue maternelle.</p>
+                <p>Cette page démontre comment structurer un site web multilingue en utilisant des techniques appropriées d'internationalisation HTML.</p>
+            </article>
+
+            <!-- Arabic Section (RTL) -->
+            <article class="content-card" lang="ar" dir="rtl">
+                <span class="flag">🇸🇦</span>
+                <h2>العربية</h2>
+                <p><strong>مرحبا بالعالم!</strong></p>
+                <p>مرحبًا بك في موقعنا متعدد اللغات. نحن نؤمن بجعل المحتوى متاحًا للجميع، بغض النظر عن لغتهم الأم.</p>
+                <p>توضح هذه الصفحة كيفية هيكلة موقع ويب متعدد اللغات باستخدام تقنيات التدويل المناسبة لـ HTML.</p>
+            </article>
+
+            <!-- Chinese Section -->
+            <article class="content-card" lang="zh-CN">
+                <span class="flag">🇨🇳</span>
+                <h2>中文</h2>
+                <p><strong>你好世界！</strong></p>
+                <p>欢迎来到我们的多语言网站。我们相信让每个人都能访问内容，无论他们的母语是什么。</p>
+                <p>此页面演示了如何使用适当的HTML国际化技术来构建多语言网站。</p>
+            </article>
+
+            <!-- Japanese Section -->
+            <article class="content-card" lang="ja">
+                <span class="flag">🇯🇵</span>
+                <h2>日本語</h2>
+                <p><strong>こんにちは世界！</strong></p>
+                <p>多言語ウェブサイトへようこそ。私たちは、母国語に関係なく、すべての人がコンテンツにアクセスできるようにすることを信じています。</p>
+                <p>このページでは、適切なHTML国際化技術を使用して多言語ウェブサイトを構築する方法を示します。</p>
+            </article>
+
+            <!-- German Section -->
+            <article class="content-card" lang="de">
+                <span class="flag">🇩🇪</span>
+                <h2>Deutsch</h2>
+                <p><strong>Hallo Welt!</strong></p>
+                <p>Willkommen auf unserer mehrsprachigen Website. Wir glauben daran, Inhalte für jeden zugänglich zu machen, unabhängig von seiner Muttersprache.</p>
+                <p>Diese Seite zeigt, wie man eine mehrsprachige Website mit geeigneten HTML-Internationalisierungstechniken strukturiert.</p>
+            </article>
+
+            <!-- Portuguese Section -->
+            <article class="content-card" lang="pt-BR">
+                <span class="flag">🇧🇷</span>
+                <h2>Português</h2>
+                <p><strong>Olá Mundo!</strong></p>
+                <p>Bem-vindo ao nosso site multilíngue. Acreditamos em tornar o conteúdo acessível a todos, independentemente do seu idioma nativo.</p>
+                <p>Esta página demonstra como estruturar um site multilíngue usando técnicas adequadas de internacionalização HTML.</p>
+            </article>
+
+            <!-- Russian Section -->
+            <article class="content-card" lang="ru">
+                <span class="flag">🇷🇺</span>
+                <h2>Русский</h2>
+                <p><strong>Привет мир!</strong></p>
+                <p>Добро пожаловать на наш многоязычный веб-сайт. Мы верим в то, что контент должен быть доступен каждому, независимо от его родного языка.</p>
+                <p>Эта страница демонстрирует, как структурировать многоязычный веб-сайт, используя правильные методы интернационализации HTML.</p>
+            </article>
+
+            <!-- Hindi Section -->
+            <article class="content-card" lang="hi">
+                <span class="flag">🇮🇳</span>
+                <h2>हिन्दी</h2>
+                <p><strong>नमस्ते दुनिया!</strong></p>
+                <p>हमारी बहुभाषी वेबसाइट पर आपका स्वागत है। हम सभी के लिए सामग्री को सुलभ बनाने में विश्वास करते हैं, चाहे उनकी मातृभाषा कुछ भी हो।</p>
+                <p>यह पृष्ठ दर्शाता है कि उचित HTML अंतर्राष्ट्रीयकरण तकनीकों का उपयोग करके बहुभाषी वेबसाइट को कैसे संरचित किया जाए।</p>
+            </article>
+
+            <!-- Korean Section -->
+            <article class="content-card" lang="ko">
+                <span class="flag">🇰🇷</span>
+                <h2>한국어</h2>
+                <p><strong>안녕하세요!</strong></p>
+                <p>다국어 웹사이트에 오신 것을 환영합니다. 우리는 모국어에 관계없이 모든 사람이 콘텐츠에 액세스할 수 있도록 하는 것을 믿습니다.</p>
+                <p>이 페이지는 적절한 HTML 국제화 기술을 사용하여 다국어 웹사이트를 구성하는 방법을 보여줍니다.</p>
+            </article>
+
+            <!-- Italian Section -->
+            <article class="content-card" lang="it">
+                <span class="flag">🇮🇹</span>
+                <h2>Italiano</h2>
+                <p><strong>Ciao Mondo!</strong></p>
+                <p>Benvenuto nel nostro sito web multilingue. Crediamo nel rendere i contenuti accessibili a tutti, indipendentemente dalla loro lingua madre.</p>
+                <p>Questa pagina dimostra come strutturare un sito web multilingue utilizzando tecniche appropriate di internazionalizzazione HTML.</p>
+            </article>
+        </div>
+
+        <section style="margin-top: 60px; padding: 40px; background-color: #ecf0f1; border-radius: 8px;">
+            <h2 style="text-align: center; margin-bottom: 30px; color: #2c3e50;">Key Features of This Multilingual Page</h2>
+            <ul style="max-width: 800px; margin: 0 auto; line-height: 2;">
+                <li><strong>Proper lang attributes:</strong> Each content section has the appropriate <code>lang</code> attribute</li>
+                <li><strong>RTL support:</strong> Arabic section includes <code>dir="rtl"</code> for proper text direction</li>
+                <li><strong>Unicode support:</strong> All languages display correctly with UTF-8 encoding</li>
+                <li><strong>Semantic HTML:</strong> Uses <code>&lt;article&gt;</code> tags for language-specific content</li>
+                <li><strong>Language switcher:</strong> Navigation includes <code>hreflang</code> attributes</li>
+                <li><strong>Responsive design:</strong> Grid layout adapts to different screen sizes</li>
+                <li><strong>Accessibility:</strong> Proper use of headings, semantic elements, and language tags</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 GlobalSite. Supporting 12 languages and counting.</p>
+        <p lang="la"><em>Veritas lux mea</em> - Truth is my light</p>
+    </footer>
+</body>
+</html>
